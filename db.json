@@ -1,0 +1,25 @@
+{
+  "todos": [
+    {
+      "title": "Learn React",
+      "status": false,
+      "remove": false,
+      "uid": "H1ALG9UyQ5hZ8JnmARHto",
+      "id": 2
+    },
+    {
+      "title": "Learn Vue",
+      "status": false,
+      "remove": false,
+      "uid": "o5Q8D3liEBhgK-OS9Dy31",
+      "id": 6
+    },
+    {
+      "title": "Train for MERN",
+      "status": false,
+      "remove": false,
+      "uid": "-trAlL_SXFRbSs6EQAb3x",
+      "id": 7
+    }
+  ]
+}
